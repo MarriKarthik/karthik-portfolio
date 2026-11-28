@@ -44,3 +44,4 @@ Then visit `http://localhost:8000`.
 - Click every social/project link.
 - Confirm the email address is correct.
 - Make sure every listed project and certificate is genuine and ready to discuss in an interview.
+Portfolio deployment refresh
