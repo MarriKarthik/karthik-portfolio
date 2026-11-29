@@ -1,0 +1,501 @@
+﻿Order_ID,Order_Date,Customer_ID,Region,Category,Product,Quantity,Unit_Price,Discount_Rate,Revenue,Cost,Profit,Sales_Channel
+ORD-00344,2025-01-01,CUST-0057,North,Home & Kitchen,Coffee Maker,3,72.82,0.15,185.69,131.18,54.51,Retail
+ORD-00469,2025-01-03,CUST-0057,East,Electronics,Keyboard,8,31.67,0.15,215.36,107.24,108.12,Online
+ORD-00057,2025-01-04,CUST-0057,West,Office Supplies,Pens Set,7,6.04,0.1,38.05,26.09,11.96,Online
+ORD-00247,2025-01-04,CUST-0074,North,Home & Kitchen,Coffee Maker,1,77.67,0.15,66.02,41.59,24.43,Wholesale
+ORD-00319,2025-01-04,CUST-0003,East,Home & Kitchen,Coffee Maker,4,73.16,0.15,248.74,177.87,70.87,Online
+ORD-00464,2025-01-04,CUST-0110,East,Home & Kitchen,Water Bottle,12,15.77,0.05,179.78,91.66,88.12,Retail
+ORD-00372,2025-01-05,CUST-0065,East,Home & Kitchen,Water Bottle,11,16.26,0,178.86,86.28,92.58,Wholesale
+ORD-00398,2025-01-05,CUST-0069,North,Furniture,Desk Lamp,6,29.77,0.05,169.69,126.83,42.86,Retail
+ORD-00013,2025-01-06,CUST-0117,North,Electronics,Headphones,11,51.58,0.05,539.01,324.34,214.67,Wholesale
+ORD-00346,2025-01-06,CUST-0001,North,Office Supplies,Printer Paper,4,11.71,0,46.84,32.81,14.03,Retail
+ORD-00076,2025-01-07,CUST-0065,West,Office Supplies,Stapler,8,8.77,0.1,63.14,47.38,15.76,Online
+ORD-00121,2025-01-08,CUST-0033,West,Office Supplies,Printer Paper,10,11.07,0.05,105.16,58.29,46.87,Wholesale
+ORD-00071,2025-01-09,CUST-0149,East,Electronics,Headphones,4,56.69,0.1,204.08,115.46,88.62,Retail
+ORD-00167,2025-01-09,CUST-0149,East,Office Supplies,Notebook Pack,6,8.3,0,49.8,32.66,17.14,Online
+ORD-00329,2025-01-12,CUST-0085,North,Electronics,Keyboard,11,33.58,0.1,332.44,168.13,164.31,Online
+ORD-00390,2025-01-12,CUST-0137,North,Furniture,Office Chair,6,142.1,0,852.6,562.11,290.49,Wholesale
+ORD-00260,2025-01-14,CUST-0099,North,Electronics,Headphones,9,55.85,0,502.65,351.68,150.97,Retail
+ORD-00177,2025-01-17,CUST-0036,East,Furniture,Standing Desk,6,257.67,0.05,1468.72,736.6,732.12,Retail
+ORD-00420,2025-01-17,CUST-0058,West,Office Supplies,Stapler,2,9.53,0.15,16.2,11.13,5.07,Online
+ORD-00270,2025-01-19,CUST-0012,West,Office Supplies,Notebook Pack,2,8.2,0,16.4,9.5,6.9,Retail
+ORD-00062,2025-01-21,CUST-0122,North,Electronics,Keyboard,4,32.62,0,130.48,71.35,59.13,Wholesale
+ORD-00438,2025-01-22,CUST-0089,South,Electronics,Monitor,9,192.87,0.15,1475.46,834.1,641.36,Retail
+ORD-00123,2025-01-23,CUST-0103,West,Office Supplies,Stapler,11,8.37,0,92.07,56.54,35.53,Wholesale
+ORD-00168,2025-01-23,CUST-0123,South,Office Supplies,Pens Set,11,6.32,0,69.52,46.7,22.82,Online
+ORD-00231,2025-01-23,CUST-0015,South,Home & Kitchen,Blender,4,59.2,0.15,201.28,145.29,55.99,Wholesale
+ORD-00314,2025-01-24,CUST-0010,West,Home & Kitchen,Storage Box,7,13.28,0,92.96,69.62,23.34,Online
+ORD-00388,2025-01-24,CUST-0035,East,Office Supplies,Pens Set,8,6.09,0.15,41.41,23.79,17.62,Retail
+ORD-00391,2025-01-25,CUST-0141,East,Electronics,Wireless Mouse,1,17.76,0,17.76,10.42,7.34,Retail
+ORD-00371,2025-01-26,CUST-0105,North,Furniture,Desk Lamp,4,28.8,0,115.2,63.98,51.22,Wholesale
+ORD-00022,2025-01-28,CUST-0050,South,Electronics,Wireless Mouse,7,18.87,0.05,125.49,64.07,61.42,Wholesale
+ORD-00433,2025-01-28,CUST-0067,West,Furniture,Bookshelf,9,96.14,0,865.26,470.48,394.78,Retail
+ORD-00102,2025-01-29,CUST-0145,South,Office Supplies,Pens Set,6,5.66,0.1,30.56,19.21,11.35,Online
+ORD-00175,2025-01-30,CUST-0008,South,Electronics,Monitor,6,188.67,0.15,962.22,644.91,317.31,Wholesale
+ORD-00083,2025-01-31,CUST-0120,East,Furniture,Bookshelf,10,101.4,0.15,861.9,519.69,342.21,Wholesale
+ORD-00290,2025-01-31,CUST-0064,West,Office Supplies,Printer Paper,12,11.52,0,138.24,93.89,44.35,Retail
+ORD-00169,2025-02-02,CUST-0011,East,Home & Kitchen,Coffee Maker,5,69.53,0,347.65,186.29,161.36,Retail
+ORD-00312,2025-02-02,CUST-0146,South,Office Supplies,Notebook Pack,8,8.01,0.1,57.67,28.58,29.09,Retail
+ORD-00077,2025-02-03,CUST-0039,East,Home & Kitchen,Blender,2,63.28,0.15,107.58,53.25,54.33,Online
+ORD-00181,2025-02-03,CUST-0032,South,Office Supplies,Pens Set,3,6.28,0,18.84,11.73,7.11,Online
+ORD-00006,2025-02-05,CUST-0098,East,Electronics,Keyboard,5,33.82,0,169.1,122.19,46.91,Retail
+ORD-00020,2025-02-06,CUST-0147,West,Furniture,Bookshelf,11,90.66,0.1,897.53,464.07,433.46,Online
+ORD-00299,2025-02-06,CUST-0077,South,Furniture,Standing Desk,2,243.49,0,486.98,283.87,203.11,Retail
+ORD-00180,2025-02-07,CUST-0082,East,Home & Kitchen,Water Bottle,12,17.27,0.1,186.52,131.86,54.66,Wholesale
+ORD-00237,2025-02-10,CUST-0069,West,Home & Kitchen,Storage Box,2,14.5,0.15,24.65,13.15,11.5,Wholesale
+ORD-00406,2025-02-10,CUST-0081,North,Home & Kitchen,Blender,10,57.91,0.1,521.19,322.91,198.28,Retail
+ORD-00028,2025-02-11,CUST-0031,South,Furniture,Office Chair,10,149.06,0,1490.6,813.65,676.95,Wholesale
+ORD-00188,2025-02-11,CUST-0008,West,Electronics,Headphones,11,57.35,0,630.85,376.39,254.46,Wholesale
+ORD-00250,2025-02-11,CUST-0003,South,Electronics,Wireless Mouse,7,17.65,0.1,111.19,68.19,43.0,Online
+ORD-00128,2025-02-13,CUST-0144,East,Electronics,Monitor,2,188.98,0.05,359.06,228.28,130.78,Wholesale
+ORD-00149,2025-02-13,CUST-0041,East,Furniture,Office Chair,4,156.39,0.1,563.0,352.85,210.15,Retail
+ORD-00322,2025-02-13,CUST-0112,South,Electronics,Keyboard,11,29.82,0.1,295.22,188.64,106.58,Online
+ORD-00183,2025-02-14,CUST-0148,North,Electronics,Headphones,7,55.23,0.1,347.95,241.95,106.0,Online
+ORD-00287,2025-02-14,CUST-0090,West,Home & Kitchen,Coffee Maker,4,78.73,0,314.92,203.0,111.92,Online
+ORD-00380,2025-02-15,CUST-0096,East,Furniture,Bookshelf,4,93.79,0.05,356.4,259.57,96.83,Wholesale
+ORD-00385,2025-02-15,CUST-0099,North,Furniture,Standing Desk,11,255.98,0.1,2534.2,1901.39,632.81,Online
+ORD-00085,2025-02-16,CUST-0045,West,Furniture,Office Chair,11,146.77,0.05,1533.75,1063.92,469.83,Wholesale
+ORD-00101,2025-02-16,CUST-0008,North,Home & Kitchen,Coffee Maker,11,74.32,0,817.52,551.27,266.25,Retail
+ORD-00147,2025-02-16,CUST-0011,West,Home & Kitchen,Blender,10,66.51,0.15,565.34,388.33,177.01,Wholesale
+ORD-00194,2025-02-16,CUST-0073,West,Home & Kitchen,Blender,4,62.83,0,251.32,124.06,127.26,Wholesale
+ORD-00396,2025-02-16,CUST-0068,West,Electronics,Wireless Mouse,5,17.88,0,89.4,67.38,22.02,Online
+ORD-00127,2025-02-18,CUST-0122,North,Office Supplies,Stapler,6,8.82,0.05,50.27,26.28,23.99,Online
+ORD-00151,2025-02-18,CUST-0150,South,Home & Kitchen,Storage Box,5,14.84,0.15,63.07,36.16,26.91,Retail
+ORD-00379,2025-02-19,CUST-0047,East,Home & Kitchen,Water Bottle,12,16.58,0.05,189.01,120.31,68.7,Wholesale
+ORD-00024,2025-02-20,CUST-0055,West,Electronics,Wireless Mouse,2,17.04,0,34.08,20.99,13.09,Online
+ORD-00295,2025-02-20,CUST-0110,South,Home & Kitchen,Coffee Maker,2,74.3,0,148.6,71.36,77.24,Wholesale
+ORD-00336,2025-02-21,CUST-0015,South,Furniture,Desk Lamp,5,29.42,0.15,125.04,92.13,32.91,Wholesale
+ORD-00397,2025-02-21,CUST-0030,North,Furniture,Office Chair,5,152.0,0.05,722.0,409.78,312.22,Online
+ORD-00159,2025-02-22,CUST-0038,West,Electronics,Headphones,2,53.0,0,106.0,77.75,28.25,Online
+ORD-00374,2025-02-22,CUST-0028,West,Electronics,Headphones,9,55.96,0.15,428.09,241.26,186.83,Online
+ORD-00130,2025-02-23,CUST-0143,East,Furniture,Desk Lamp,11,26.76,0.1,264.92,135.19,129.73,Online
+ORD-00349,2025-02-23,CUST-0024,East,Electronics,Headphones,3,52.02,0.1,140.45,70.37,70.08,Wholesale
+ORD-00264,2025-02-24,CUST-0085,West,Furniture,Bookshelf,1,92.45,0.1,83.2,54.38,28.82,Retail
+ORD-00043,2025-02-25,CUST-0030,West,Home & Kitchen,Storage Box,12,13.86,0.05,158.0,119.38,38.62,Wholesale
+ORD-00064,2025-02-25,CUST-0020,South,Electronics,Headphones,10,54.09,0.1,486.81,331.13,155.68,Online
+ORD-00124,2025-02-25,CUST-0033,East,Home & Kitchen,Blender,2,60.24,0,120.48,62.83,57.65,Wholesale
+ORD-00012,2025-02-26,CUST-0120,East,Furniture,Desk Lamp,11,28.43,0.1,281.46,165.42,116.04,Wholesale
+ORD-00402,2025-02-27,CUST-0135,South,Home & Kitchen,Blender,1,59.64,0,59.64,33.87,25.77,Wholesale
+ORD-00122,2025-02-28,CUST-0129,South,Electronics,Monitor,8,180.38,0.05,1370.89,699.89,671.0,Wholesale
+ORD-00126,2025-02-28,CUST-0103,West,Furniture,Standing Desk,8,256.41,0,2051.28,1459.85,591.43,Wholesale
+ORD-00138,2025-03-03,CUST-0059,East,Electronics,Monitor,12,170.66,0.1,1843.13,1080.92,762.21,Online
+ORD-00481,2025-03-03,CUST-0011,West,Electronics,Monitor,10,187.61,0,1876.1,1184.97,691.13,Retail
+ORD-00129,2025-03-04,CUST-0074,East,Home & Kitchen,Storage Box,11,14.82,0.1,146.72,100.05,46.67,Retail
+ORD-00328,2025-03-04,CUST-0022,East,Electronics,Wireless Mouse,4,17.13,0,68.52,40.58,27.94,Online
+ORD-00492,2025-03-04,CUST-0073,East,Office Supplies,Printer Paper,10,12.29,0.15,104.46,65.89,38.57,Retail
+ORD-00499,2025-03-06,CUST-0084,West,Furniture,Desk Lamp,1,28.73,0,28.73,20.71,8.02,Retail
+ORD-00059,2025-03-07,CUST-0110,South,Electronics,Monitor,10,184.69,0.15,1569.87,790.44,779.43,Retail
+ORD-00414,2025-03-07,CUST-0099,West,Electronics,Monitor,11,183.06,0.15,1711.61,975.82,735.79,Wholesale
+ORD-00456,2025-03-07,CUST-0015,South,Furniture,Desk Lamp,11,25.94,0.15,242.54,155.28,87.26,Retail
+ORD-00224,2025-03-09,CUST-0079,North,Home & Kitchen,Blender,10,62.58,0,625.8,418.27,207.53,Retail
+ORD-00296,2025-03-09,CUST-0096,South,Office Supplies,Printer Paper,5,12.3,0,61.5,33.83,27.67,Online
+ORD-00417,2025-03-09,CUST-0150,West,Furniture,Bookshelf,12,98.96,0,1187.52,756.97,430.55,Wholesale
+ORD-00280,2025-03-10,CUST-0037,West,Office Supplies,Notebook Pack,4,7.51,0.05,28.54,16.68,11.86,Retail
+ORD-00300,2025-03-10,CUST-0113,East,Furniture,Office Chair,9,133.6,0.15,1022.04,676.6,345.44,Wholesale
+ORD-00444,2025-03-10,CUST-0142,North,Office Supplies,Stapler,8,8.8,0.1,63.36,35.83,27.53,Online
+ORD-00333,2025-03-12,CUST-0140,North,Home & Kitchen,Water Bottle,11,15.36,0.15,143.62,108.91,34.71,Retail
+ORD-00133,2025-03-14,CUST-0088,South,Electronics,Wireless Mouse,12,17.18,0.15,175.24,104.72,70.52,Retail
+ORD-00291,2025-03-14,CUST-0024,West,Office Supplies,Stapler,7,8.39,0.1,52.86,37.13,15.73,Wholesale
+ORD-00345,2025-03-14,CUST-0023,East,Office Supplies,Notebook Pack,4,8.62,0.05,32.76,17.26,15.5,Retail
+ORD-00165,2025-03-15,CUST-0048,North,Office Supplies,Stapler,1,8.79,0.15,7.47,4.78,2.69,Wholesale
+ORD-00051,2025-03-17,CUST-0133,West,Electronics,Wireless Mouse,7,17.07,0,119.49,89.41,30.08,Online
+ORD-00341,2025-03-17,CUST-0102,North,Furniture,Office Chair,9,155.68,0.05,1331.06,778.14,552.92,Retail
+ORD-00360,2025-03-17,CUST-0142,East,Office Supplies,Pens Set,12,5.6,0,67.2,42.72,24.48,Retail
+ORD-00362,2025-03-17,CUST-0089,West,Electronics,Wireless Mouse,10,18.82,0,188.2,136.05,52.15,Retail
+ORD-00447,2025-03-18,CUST-0119,North,Office Supplies,Stapler,4,9.34,0.15,31.76,17.83,13.93,Retail
+ORD-00055,2025-03-19,CUST-0105,East,Furniture,Standing Desk,12,268.59,0,3223.08,1605.04,1618.04,Wholesale
+ORD-00246,2025-03-19,CUST-0124,West,Electronics,Keyboard,9,31.35,0.1,253.94,165.82,88.12,Online
+ORD-00243,2025-03-20,CUST-0141,East,Furniture,Bookshelf,4,96.06,0.1,345.82,189.79,156.03,Retail
+ORD-00425,2025-03-20,CUST-0147,East,Office Supplies,Notebook Pack,11,8.44,0.15,78.91,44.53,34.38,Online
+ORD-00116,2025-03-21,CUST-0009,East,Home & Kitchen,Coffee Maker,8,73.9,0.15,502.52,375.09,127.43,Online
+ORD-00313,2025-03-22,CUST-0012,North,Office Supplies,Notebook Pack,10,7.65,0,76.5,47.62,28.88,Online
+ORD-00091,2025-03-23,CUST-0030,West,Office Supplies,Notebook Pack,9,7.48,0.1,60.59,45.92,14.67,Online
+ORD-00015,2025-03-24,CUST-0079,South,Electronics,Headphones,8,51.58,0,412.64,240.01,172.63,Online
+ORD-00254,2025-03-25,CUST-0036,North,Furniture,Standing Desk,11,253.0,0.15,2365.55,1635.94,729.61,Wholesale
+ORD-00025,2025-03-26,CUST-0074,West,Home & Kitchen,Coffee Maker,7,80.12,0.05,532.8,372.87,159.93,Wholesale
+ORD-00431,2025-03-27,CUST-0027,South,Electronics,Wireless Mouse,4,19.05,0,76.2,45.63,30.57,Wholesale
+ORD-00472,2025-03-28,CUST-0071,West,Electronics,Headphones,4,59.19,0,236.76,119.4,117.36,Retail
+ORD-00205,2025-03-30,CUST-0068,West,Home & Kitchen,Storage Box,9,14.39,0.05,123.03,88.94,34.09,Online
+ORD-00103,2025-03-31,CUST-0060,West,Electronics,Monitor,10,179.93,0,1799.3,1157.46,641.84,Wholesale
+ORD-00327,2025-03-31,CUST-0119,North,Electronics,Monitor,8,187.14,0.15,1272.55,699.85,572.7,Online
+ORD-00475,2025-03-31,CUST-0030,East,Home & Kitchen,Coffee Maker,9,75.04,0,675.36,388.46,286.9,Wholesale
+ORD-00039,2025-04-01,CUST-0064,East,Home & Kitchen,Coffee Maker,3,78.39,0.05,223.41,132.99,90.42,Online
+ORD-00067,2025-04-01,CUST-0083,South,Office Supplies,Stapler,8,9.47,0.1,68.18,44.04,24.14,Online
+ORD-00213,2025-04-01,CUST-0075,North,Electronics,Monitor,8,192.57,0,1540.56,1154.49,386.07,Online
+ORD-00479,2025-04-02,CUST-0049,West,Home & Kitchen,Storage Box,6,14.88,0,89.28,49.58,39.7,Wholesale
+ORD-00132,2025-04-03,CUST-0145,West,Office Supplies,Pens Set,6,5.53,0.05,31.52,22.81,8.71,Online
+ORD-00173,2025-04-03,CUST-0115,West,Office Supplies,Pens Set,2,5.83,0,11.66,6.56,5.1,Online
+ORD-00457,2025-04-03,CUST-0121,West,Home & Kitchen,Coffee Maker,12,80.37,0.05,916.22,495.35,420.87,Online
+ORD-00060,2025-04-04,CUST-0098,East,Electronics,Headphones,7,52.46,0.05,348.86,199.38,149.48,Retail
+ORD-00069,2025-04-04,CUST-0071,North,Home & Kitchen,Water Bottle,6,15.59,0.05,88.86,64.56,24.3,Wholesale
+ORD-00496,2025-04-05,CUST-0021,South,Electronics,Keyboard,12,32.83,0,393.96,292.84,101.12,Online
+ORD-00278,2025-04-06,CUST-0126,East,Office Supplies,Pens Set,4,5.63,0.1,20.27,13.54,6.73,Wholesale
+ORD-00454,2025-04-06,CUST-0085,North,Furniture,Bookshelf,10,97.45,0,974.5,580.89,393.61,Retail
+ORD-00044,2025-04-08,CUST-0138,South,Office Supplies,Notebook Pack,12,7.36,0.1,79.49,58.76,20.73,Retail
+ORD-00070,2025-04-08,CUST-0122,West,Electronics,Keyboard,12,31.94,0.1,344.95,238.8,106.15,Retail
+ORD-00154,2025-04-09,CUST-0130,North,Furniture,Desk Lamp,3,27.09,0,81.27,56.94,24.33,Wholesale
+ORD-00368,2025-04-09,CUST-0051,East,Furniture,Office Chair,4,143.99,0,575.96,424.51,151.45,Retail
+ORD-00283,2025-04-10,CUST-0126,South,Home & Kitchen,Blender,7,61.16,0.1,385.31,275.56,109.75,Online
+ORD-00394,2025-04-12,CUST-0042,North,Furniture,Bookshelf,9,92.84,0,835.56,496.93,338.63,Wholesale
+ORD-00480,2025-04-13,CUST-0092,South,Furniture,Desk Lamp,5,26.79,0,133.95,95.61,38.34,Online
+ORD-00209,2025-04-14,CUST-0063,North,Office Supplies,Pens Set,3,6.11,0,18.33,11.81,6.52,Wholesale
+ORD-00090,2025-04-15,CUST-0008,South,Office Supplies,Printer Paper,5,12.73,0.1,57.29,35.27,22.02,Wholesale
+ORD-00351,2025-04-16,CUST-0068,East,Furniture,Standing Desk,12,269.24,0.15,2746.25,1879.51,866.74,Retail
+ORD-00080,2025-04-19,CUST-0001,West,Office Supplies,Notebook Pack,3,7.58,0,22.74,11.39,11.35,Retail
+ORD-00301,2025-04-20,CUST-0026,South,Furniture,Standing Desk,10,274.97,0.1,2474.73,1247.94,1226.79,Online
+ORD-00163,2025-04-21,CUST-0062,West,Furniture,Standing Desk,2,249.09,0.05,473.27,243.32,229.95,Wholesale
+ORD-00063,2025-04-22,CUST-0030,South,Home & Kitchen,Storage Box,6,14.24,0,85.44,64.07,21.37,Retail
+ORD-00286,2025-04-22,CUST-0116,East,Home & Kitchen,Coffee Maker,12,72.57,0,870.84,661.67,209.17,Retail
+ORD-00458,2025-04-23,CUST-0043,East,Home & Kitchen,Water Bottle,10,16.32,0,163.2,101.68,61.52,Retail
+ORD-00114,2025-04-24,CUST-0012,North,Electronics,Monitor,12,184.3,0.05,2101.02,1077.13,1023.89,Retail
+ORD-00160,2025-04-24,CUST-0061,West,Home & Kitchen,Storage Box,1,13.0,0.1,11.7,7.26,4.44,Online
+ORD-00378,2025-04-24,CUST-0143,South,Home & Kitchen,Storage Box,9,14.77,0.05,126.28,90.34,35.94,Retail
+ORD-00483,2025-04-24,CUST-0129,East,Furniture,Office Chair,9,144.5,0.1,1170.45,739.04,431.41,Retail
+ORD-00041,2025-04-27,CUST-0018,East,Furniture,Office Chair,11,142.64,0,1569.04,875.54,693.5,Retail
+ORD-00073,2025-04-29,CUST-0048,South,Electronics,Keyboard,6,33.24,0,199.44,148.83,50.61,Online
+ORD-00276,2025-04-29,CUST-0051,West,Home & Kitchen,Water Bottle,3,15.73,0.1,42.47,29.15,13.32,Wholesale
+ORD-00082,2025-04-30,CUST-0069,South,Office Supplies,Printer Paper,7,12.09,0,84.63,55.97,28.66,Online
+ORD-00450,2025-04-30,CUST-0012,North,Electronics,Keyboard,9,31.43,0.05,268.73,198.06,70.67,Wholesale
+ORD-00358,2025-05-01,CUST-0129,South,Home & Kitchen,Storage Box,2,14.9,0.1,26.82,18.24,8.58,Online
+ORD-00182,2025-05-02,CUST-0142,South,Home & Kitchen,Coffee Maker,6,75.87,0.15,386.94,236.37,150.57,Wholesale
+ORD-00352,2025-05-02,CUST-0014,East,Electronics,Wireless Mouse,7,18.14,0.15,107.93,66.64,41.29,Online
+ORD-00054,2025-05-03,CUST-0139,North,Office Supplies,Stapler,2,8.62,0.05,16.38,9.4,6.98,Online
+ORD-00096,2025-05-03,CUST-0098,West,Home & Kitchen,Water Bottle,7,15.53,0,108.71,66.58,42.13,Wholesale
+ORD-00157,2025-05-03,CUST-0113,West,Office Supplies,Stapler,4,9.26,0.05,35.19,22.51,12.68,Retail
+ORD-00240,2025-05-03,CUST-0067,East,Office Supplies,Pens Set,7,6.03,0.1,37.99,22.06,15.93,Wholesale
+ORD-00016,2025-05-04,CUST-0137,South,Electronics,Wireless Mouse,12,18.91,0.1,204.23,153.96,50.27,Online
+ORD-00119,2025-05-05,CUST-0060,East,Furniture,Desk Lamp,2,26.69,0.15,45.37,24.52,20.85,Online
+ORD-00203,2025-05-05,CUST-0106,South,Electronics,Wireless Mouse,4,17.83,0,71.32,42.6,28.72,Retail
+ORD-00008,2025-05-06,CUST-0143,South,Furniture,Standing Desk,7,280.36,0.05,1864.39,1229.01,635.38,Wholesale
+ORD-00206,2025-05-07,CUST-0126,East,Office Supplies,Pens Set,4,6.26,0.05,23.79,16.11,7.68,Retail
+ORD-00078,2025-05-08,CUST-0134,West,Electronics,Monitor,10,188.37,0.15,1601.14,869.73,731.41,Retail
+ORD-00387,2025-05-08,CUST-0079,South,Furniture,Bookshelf,5,88.96,0,444.8,276.19,168.61,Online
+ORD-00422,2025-05-09,CUST-0051,South,Furniture,Standing Desk,4,270.61,0.05,1028.32,650.98,377.34,Retail
+ORD-00061,2025-05-10,CUST-0058,North,Electronics,Monitor,1,167.1,0.15,142.03,106.03,36.0,Wholesale
+ORD-00104,2025-05-11,CUST-0074,South,Home & Kitchen,Storage Box,11,14.89,0,163.79,99.96,63.83,Online
+ORD-00225,2025-05-11,CUST-0017,North,Electronics,Keyboard,10,29.67,0,296.7,171.04,125.66,Online
+ORD-00411,2025-05-11,CUST-0049,East,Furniture,Desk Lamp,2,26.73,0.1,48.11,34.2,13.91,Online
+ORD-00111,2025-05-12,CUST-0020,South,Home & Kitchen,Storage Box,12,14.68,0.05,167.35,102.27,65.08,Online
+ORD-00377,2025-05-13,CUST-0049,East,Home & Kitchen,Blender,7,62.82,0,439.74,333.56,106.18,Wholesale
+ORD-00179,2025-05-14,CUST-0052,North,Home & Kitchen,Water Bottle,10,16.5,0.05,156.75,119.07,37.68,Online
+ORD-00014,2025-05-15,CUST-0051,South,Furniture,Office Chair,11,152.93,0.05,1598.12,994.26,603.86,Retail
+ORD-00356,2025-05-15,CUST-0025,North,Furniture,Bookshelf,10,89.7,0,897.0,605.49,291.51,Wholesale
+ORD-00498,2025-05-15,CUST-0073,West,Furniture,Office Chair,11,140.58,0.1,1391.74,764.44,627.3,Wholesale
+ORD-00099,2025-05-16,CUST-0137,West,Office Supplies,Stapler,11,9.51,0,104.61,75.18,29.43,Retail
+ORD-00192,2025-05-17,CUST-0108,South,Home & Kitchen,Water Bottle,3,14.85,0,44.55,33.18,11.37,Online
+ORD-00249,2025-05-17,CUST-0058,East,Home & Kitchen,Coffee Maker,6,74.51,0.1,402.35,220.53,181.82,Wholesale
+ORD-00419,2025-05-17,CUST-0076,South,Furniture,Bookshelf,11,89.63,0.05,936.63,465.85,470.78,Wholesale
+ORD-00495,2025-05-17,CUST-0116,West,Home & Kitchen,Storage Box,8,14.56,0.05,110.66,69.26,41.4,Online
+ORD-00366,2025-05-18,CUST-0125,East,Home & Kitchen,Coffee Maker,4,71.54,0.1,257.54,183.04,74.5,Online
+ORD-00259,2025-05-19,CUST-0132,West,Electronics,Keyboard,2,31.65,0,63.3,40.26,23.04,Online
+ORD-00058,2025-05-20,CUST-0104,South,Home & Kitchen,Blender,1,60.37,0.1,54.33,36.41,17.92,Retail
+ORD-00118,2025-05-22,CUST-0006,North,Furniture,Office Chair,8,148.78,0,1190.24,785.17,405.07,Retail
+ORD-00004,2025-05-23,CUST-0089,East,Furniture,Desk Lamp,6,26.18,0,157.08,79.65,77.43,Online
+ORD-00068,2025-05-23,CUST-0008,West,Home & Kitchen,Water Bottle,8,16.28,0.15,110.7,64.88,45.82,Retail
+ORD-00131,2025-05-23,CUST-0007,East,Furniture,Standing Desk,9,264.72,0.15,2025.11,1336.48,688.63,Online
+ORD-00292,2025-05-23,CUST-0024,West,Office Supplies,Stapler,8,9.12,0.05,69.31,50.13,19.18,Wholesale
+ORD-00487,2025-05-24,CUST-0026,East,Home & Kitchen,Water Bottle,10,17.23,0,172.3,115.8,56.5,Online
+ORD-00034,2025-05-25,CUST-0014,North,Furniture,Bookshelf,4,95.08,0.05,361.3,198.83,162.47,Wholesale
+ORD-00150,2025-05-25,CUST-0086,North,Home & Kitchen,Blender,6,57.56,0.15,293.56,192.77,100.79,Retail
+ORD-00186,2025-05-26,CUST-0137,North,Electronics,Headphones,4,53.02,0.15,180.27,118.08,62.19,Wholesale
+ORD-00463,2025-05-26,CUST-0148,North,Home & Kitchen,Storage Box,4,14.47,0,57.88,40.58,17.3,Wholesale
+ORD-00474,2025-05-26,CUST-0104,North,Office Supplies,Pens Set,5,6.1,0,30.5,16.3,14.2,Retail
+ORD-00162,2025-05-27,CUST-0021,North,Home & Kitchen,Water Bottle,12,15.87,0.1,171.4,82.52,88.88,Retail
+ORD-00282,2025-05-28,CUST-0003,West,Furniture,Desk Lamp,6,28.53,0.1,154.06,111.28,42.78,Online
+ORD-00208,2025-05-29,CUST-0066,West,Electronics,Headphones,12,53.65,0,643.8,388.77,255.03,Online
+ORD-00232,2025-05-29,CUST-0061,East,Furniture,Bookshelf,10,99.14,0.15,842.69,597.59,245.1,Online
+ORD-00323,2025-05-30,CUST-0020,South,Office Supplies,Pens Set,7,5.83,0.05,38.77,21.56,17.21,Online
+ORD-00354,2025-05-30,CUST-0068,North,Electronics,Monitor,2,188.2,0.05,357.58,218.79,138.79,Wholesale
+ORD-00381,2025-05-31,CUST-0019,West,Home & Kitchen,Coffee Maker,8,79.4,0,635.2,408.69,226.51,Online
+ORD-00220,2025-06-01,CUST-0096,West,Office Supplies,Printer Paper,4,11.96,0,47.84,29.06,18.78,Wholesale
+ORD-00273,2025-06-01,CUST-0053,West,Home & Kitchen,Coffee Maker,2,73.18,0,146.36,84.31,62.05,Retail
+ORD-00437,2025-06-01,CUST-0143,South,Furniture,Bookshelf,11,101.95,0.05,1065.38,514.71,550.67,Online
+ORD-00214,2025-06-02,CUST-0127,South,Electronics,Headphones,5,59.3,0.1,266.85,168.68,98.17,Wholesale
+ORD-00235,2025-06-03,CUST-0037,West,Home & Kitchen,Water Bottle,9,15.34,0.1,124.25,67.48,56.77,Online
+ORD-00342,2025-06-04,CUST-0082,South,Office Supplies,Printer Paper,3,12.56,0.1,33.91,25.4,8.51,Wholesale
+ORD-00239,2025-06-05,CUST-0063,South,Electronics,Keyboard,4,33.26,0,133.04,91.96,41.08,Retail
+ORD-00152,2025-06-08,CUST-0085,South,Home & Kitchen,Water Bottle,10,15.51,0,155.1,90.81,64.29,Wholesale
+ORD-00308,2025-06-08,CUST-0017,East,Electronics,Keyboard,3,31.11,0.15,79.33,51.1,28.23,Wholesale
+ORD-00018,2025-06-09,CUST-0017,East,Home & Kitchen,Storage Box,8,13.89,0.15,94.45,51.89,42.56,Online
+ORD-00134,2025-06-09,CUST-0021,East,Office Supplies,Notebook Pack,1,7.56,0,7.56,4.94,2.62,Retail
+ORD-00317,2025-06-09,CUST-0145,East,Office Supplies,Notebook Pack,9,7.37,0.1,59.7,32.01,27.69,Wholesale
+ORD-00365,2025-06-09,CUST-0077,West,Office Supplies,Stapler,12,9.68,0,116.16,63.17,52.99,Retail
+ORD-00027,2025-06-10,CUST-0041,North,Electronics,Wireless Mouse,10,18.01,0.1,162.09,116.5,45.59,Wholesale
+ORD-00030,2025-06-10,CUST-0081,North,Furniture,Bookshelf,7,97.61,0,683.27,385.36,297.91,Online
+ORD-00178,2025-06-10,CUST-0100,North,Office Supplies,Printer Paper,2,12.45,0,24.9,15.43,9.47,Retail
+ORD-00145,2025-06-11,CUST-0071,North,Furniture,Standing Desk,2,257.6,0.1,463.68,261.88,201.8,Retail
+ORD-00253,2025-06-11,CUST-0102,North,Electronics,Keyboard,10,33.29,0,332.9,226.23,106.67,Retail
+ORD-00184,2025-06-12,CUST-0142,South,Electronics,Monitor,8,175.52,0.15,1193.54,866.31,327.23,Online
+ORD-00305,2025-06-12,CUST-0121,North,Furniture,Standing Desk,10,254.4,0.1,2289.6,1536.83,752.77,Online
+ORD-00442,2025-06-12,CUST-0040,East,Home & Kitchen,Blender,6,63.58,0.15,324.26,218.61,105.65,Retail
+ORD-00191,2025-06-13,CUST-0062,West,Office Supplies,Stapler,3,9.02,0.05,25.71,13.11,12.6,Online
+ORD-00266,2025-06-13,CUST-0101,East,Office Supplies,Stapler,10,8.75,0,87.5,48.87,38.63,Online
+ORD-00315,2025-06-14,CUST-0096,North,Furniture,Standing Desk,12,250.48,0.05,2855.47,1432.9,1422.57,Wholesale
+ORD-00429,2025-06-14,CUST-0133,East,Home & Kitchen,Coffee Maker,7,75.48,0.05,501.94,280.68,221.26,Wholesale
+ORD-00294,2025-06-15,CUST-0088,North,Office Supplies,Pens Set,9,5.65,0.15,43.22,31.06,12.16,Online
+ORD-00451,2025-06-15,CUST-0097,West,Electronics,Headphones,12,55.69,0.05,634.87,406.09,228.78,Retail
+ORD-00009,2025-06-16,CUST-0146,East,Electronics,Keyboard,1,31.49,0.05,29.92,14.92,15.0,Online
+ORD-00193,2025-06-17,CUST-0079,West,Office Supplies,Printer Paper,3,12.95,0.1,34.96,21.35,13.61,Online
+ORD-00326,2025-06-17,CUST-0013,East,Furniture,Office Chair,12,155.87,0,1870.44,1105.33,765.11,Retail
+ORD-00171,2025-06-19,CUST-0099,East,Office Supplies,Notebook Pack,6,8.5,0.1,45.9,31.58,14.32,Online
+ORD-00364,2025-06-19,CUST-0006,East,Furniture,Office Chair,12,154.76,0.1,1671.41,1222.08,449.33,Retail
+ORD-00142,2025-06-20,CUST-0090,East,Furniture,Office Chair,9,145.71,0,1311.39,700.67,610.72,Wholesale
+ORD-00199,2025-06-20,CUST-0082,South,Home & Kitchen,Blender,3,65.9,0.15,168.05,87.24,80.81,Retail
+ORD-00491,2025-06-21,CUST-0089,North,Office Supplies,Pens Set,6,6.06,0.15,30.91,21.85,9.06,Retail
+ORD-00155,2025-06-22,CUST-0043,West,Furniture,Standing Desk,3,246.72,0,740.16,498.87,241.29,Online
+ORD-00216,2025-06-22,CUST-0110,East,Office Supplies,Printer Paper,3,12.68,0.15,32.33,23.64,8.69,Online
+ORD-00375,2025-06-22,CUST-0077,South,Office Supplies,Pens Set,5,6.15,0.05,29.21,21.81,7.4,Online
+ORD-00494,2025-06-22,CUST-0082,East,Home & Kitchen,Blender,2,58.65,0,117.3,63.8,53.5,Wholesale
+ORD-00403,2025-06-23,CUST-0099,South,Electronics,Monitor,11,179.48,0,1974.28,1314.55,659.73,Wholesale
+ORD-00094,2025-06-24,CUST-0126,South,Office Supplies,Notebook Pack,5,8.43,0.05,40.04,25.72,14.32,Retail
+ORD-00383,2025-06-25,CUST-0021,West,Home & Kitchen,Blender,3,65.59,0.05,186.93,99.17,87.76,Retail
+ORD-00399,2025-06-25,CUST-0099,West,Furniture,Office Chair,7,155.73,0.1,981.1,545.6,435.5,Retail
+ORD-00357,2025-06-26,CUST-0108,West,Home & Kitchen,Water Bottle,9,16.87,0,151.83,107.67,44.16,Wholesale
+ORD-00255,2025-06-27,CUST-0102,East,Electronics,Wireless Mouse,7,18.98,0,132.86,76.44,56.42,Online
+ORD-00207,2025-06-28,CUST-0102,East,Office Supplies,Pens Set,2,6.17,0.15,10.49,6.15,4.34,Online
+ORD-00427,2025-06-28,CUST-0136,West,Furniture,Desk Lamp,11,27.24,0.05,284.66,160.04,124.62,Wholesale
+ORD-00108,2025-06-30,CUST-0036,North,Furniture,Desk Lamp,10,28.8,0.05,273.6,186.56,87.04,Wholesale
+ORD-00410,2025-07-01,CUST-0036,West,Office Supplies,Pens Set,12,5.56,0,66.72,35.09,31.63,Online
+ORD-00334,2025-07-03,CUST-0047,North,Home & Kitchen,Blender,6,62.02,0.15,316.3,186.22,130.08,Retail
+ORD-00389,2025-07-03,CUST-0034,South,Furniture,Desk Lamp,7,26.78,0,187.46,128.15,59.31,Wholesale
+ORD-00166,2025-07-04,CUST-0096,East,Electronics,Wireless Mouse,7,16.69,0.1,105.15,61.86,43.29,Wholesale
+ORD-00448,2025-07-06,CUST-0041,South,Electronics,Keyboard,10,33.32,0,333.2,173.03,160.17,Wholesale
+ORD-00196,2025-07-07,CUST-0074,North,Electronics,Monitor,1,181.78,0.15,154.51,89.85,64.66,Retail
+ORD-00201,2025-07-08,CUST-0007,West,Office Supplies,Notebook Pack,7,7.75,0.15,46.11,33.74,12.37,Retail
+ORD-00032,2025-07-09,CUST-0136,North,Office Supplies,Printer Paper,8,12.39,0.15,84.25,54.87,29.38,Wholesale
+ORD-00311,2025-07-10,CUST-0110,East,Furniture,Bookshelf,12,99.13,0,1189.56,580.77,608.79,Wholesale
+ORD-00161,2025-07-11,CUST-0038,South,Furniture,Office Chair,6,152.87,0,917.22,607.19,310.03,Online
+ORD-00272,2025-07-11,CUST-0007,West,Home & Kitchen,Blender,11,63.89,0.15,597.37,311.95,285.42,Online
+ORD-00229,2025-07-14,CUST-0029,North,Furniture,Desk Lamp,8,26.45,0.05,201.02,107.1,93.92,Wholesale
+ORD-00258,2025-07-14,CUST-0079,West,Furniture,Standing Desk,6,243.63,0.05,1388.69,668.59,720.1,Retail
+ORD-00262,2025-07-14,CUST-0043,West,Furniture,Desk Lamp,5,26.96,0.05,128.06,66.7,61.36,Retail
+ORD-00158,2025-07-15,CUST-0124,East,Home & Kitchen,Water Bottle,4,15.07,0.15,51.24,28.18,23.06,Wholesale
+ORD-00363,2025-07-16,CUST-0103,North,Home & Kitchen,Blender,1,59.77,0,59.77,31.1,28.67,Retail
+ORD-00279,2025-07-18,CUST-0077,North,Home & Kitchen,Coffee Maker,6,79.15,0.05,451.16,294.55,156.61,Wholesale
+ORD-00337,2025-07-18,CUST-0092,North,Office Supplies,Printer Paper,3,12.18,0,36.54,25.79,10.75,Wholesale
+ORD-00228,2025-07-21,CUST-0140,West,Furniture,Desk Lamp,1,30.14,0,30.14,18.37,11.77,Wholesale
+ORD-00107,2025-07-22,CUST-0074,South,Office Supplies,Notebook Pack,10,8.53,0,85.3,58.74,26.56,Wholesale
+ORD-00297,2025-07-22,CUST-0123,North,Office Supplies,Printer Paper,7,12.39,0,86.73,41.66,45.07,Online
+ORD-00139,2025-07-23,CUST-0148,West,Electronics,Monitor,1,192.13,0.1,172.92,124.74,48.18,Wholesale
+ORD-00467,2025-07-23,CUST-0042,North,Furniture,Office Chair,12,143.76,0,1725.12,1165.85,559.27,Online
+ORD-00497,2025-07-23,CUST-0102,North,Electronics,Wireless Mouse,2,18.14,0.1,32.65,15.91,16.74,Online
+ORD-00088,2025-07-25,CUST-0104,North,Electronics,Monitor,2,172.87,0.05,328.45,168.32,160.13,Wholesale
+ORD-00217,2025-07-25,CUST-0067,West,Electronics,Keyboard,3,31.1,0.1,83.97,46.14,37.83,Online
+ORD-00084,2025-07-26,CUST-0083,East,Office Supplies,Stapler,8,9.14,0,73.12,53.31,19.81,Online
+ORD-00140,2025-07-27,CUST-0118,East,Home & Kitchen,Storage Box,2,12.93,0.1,23.27,13.29,9.98,Online
+ORD-00046,2025-07-29,CUST-0098,South,Office Supplies,Stapler,12,9.08,0.05,103.51,55.24,48.27,Wholesale
+ORD-00087,2025-07-29,CUST-0127,East,Office Supplies,Pens Set,11,6.34,0,69.74,39.92,29.82,Wholesale
+ORD-00156,2025-07-30,CUST-0115,South,Office Supplies,Printer Paper,8,11.59,0.15,78.81,54.35,24.46,Wholesale
+ORD-00242,2025-07-31,CUST-0150,West,Electronics,Keyboard,12,29.52,0,354.24,224.92,129.32,Retail
+ORD-00261,2025-07-31,CUST-0147,South,Home & Kitchen,Coffee Maker,12,79.86,0.15,814.57,614.09,200.48,Wholesale
+ORD-00478,2025-07-31,CUST-0088,North,Office Supplies,Notebook Pack,12,7.68,0.05,87.55,44.3,43.25,Wholesale
+ORD-00110,2025-08-01,CUST-0129,East,Furniture,Desk Lamp,3,29.69,0.15,75.71,44.1,31.61,Online
+ORD-00412,2025-08-01,CUST-0035,West,Electronics,Wireless Mouse,8,18.46,0.1,132.91,99.38,33.53,Online
+ORD-00230,2025-08-03,CUST-0013,South,Electronics,Keyboard,4,29.96,0,119.84,58.65,61.19,Wholesale
+ORD-00263,2025-08-04,CUST-0127,South,Office Supplies,Stapler,2,8.64,0.05,16.42,9.02,7.4,Retail
+ORD-00489,2025-08-04,CUST-0125,East,Home & Kitchen,Water Bottle,11,16.09,0.15,150.44,85.51,64.93,Retail
+ORD-00002,2025-08-05,CUST-0144,South,Electronics,Wireless Mouse,2,17.23,0,34.46,22.35,12.11,Wholesale
+ORD-00035,2025-08-05,CUST-0068,South,Office Supplies,Notebook Pack,1,8.35,0.05,7.93,5.22,2.71,Wholesale
+ORD-00269,2025-08-05,CUST-0130,West,Home & Kitchen,Coffee Maker,8,74.75,0.15,508.3,301.03,207.27,Wholesale
+ORD-00331,2025-08-07,CUST-0039,North,Furniture,Bookshelf,4,91.58,0,366.32,221.58,144.74,Wholesale
+ORD-00353,2025-08-07,CUST-0053,South,Electronics,Headphones,11,54.83,0.15,512.66,260.0,252.66,Wholesale
+ORD-00277,2025-08-08,CUST-0017,North,Home & Kitchen,Coffee Maker,12,71.47,0,857.64,592.33,265.31,Wholesale
+ORD-00443,2025-08-08,CUST-0112,East,Furniture,Office Chair,6,151.63,0,909.78,618.12,291.66,Retail
+ORD-00045,2025-08-09,CUST-0077,East,Electronics,Headphones,10,56.44,0.05,536.18,276.08,260.1,Wholesale
+ORD-00136,2025-08-09,CUST-0012,South,Electronics,Headphones,11,54.88,0.15,513.13,342.15,170.98,Retail
+ORD-00265,2025-08-09,CUST-0081,South,Furniture,Bookshelf,6,101.8,0.15,519.18,278.4,240.78,Retail
+ORD-00271,2025-08-09,CUST-0143,South,Electronics,Wireless Mouse,2,17.2,0.05,32.68,22.52,10.16,Retail
+ORD-00185,2025-08-10,CUST-0058,East,Electronics,Wireless Mouse,9,17.44,0,156.96,82.46,74.5,Wholesale
+ORD-00141,2025-08-12,CUST-0080,East,Electronics,Keyboard,7,31.49,0.15,187.37,94.06,93.31,Online
+ORD-00309,2025-08-12,CUST-0015,East,Furniture,Office Chair,4,154.85,0,619.4,317.43,301.97,Wholesale
+ORD-00347,2025-08-13,CUST-0097,North,Home & Kitchen,Water Bottle,7,16.98,0.1,106.97,61.87,45.1,Retail
+ORD-00436,2025-08-13,CUST-0035,West,Home & Kitchen,Blender,11,61.74,0,679.14,427.43,251.71,Wholesale
+ORD-00036,2025-08-15,CUST-0039,North,Home & Kitchen,Coffee Maker,2,80.34,0,160.68,108.22,52.46,Retail
+ORD-00048,2025-08-15,CUST-0044,North,Home & Kitchen,Water Bottle,9,16.75,0.1,135.68,101.59,34.09,Retail
+ORD-00079,2025-08-15,CUST-0026,South,Office Supplies,Stapler,5,9.17,0.15,38.97,25.36,13.61,Wholesale
+ORD-00105,2025-08-15,CUST-0078,South,Office Supplies,Pens Set,11,6.18,0.1,61.18,37.19,23.99,Retail
+ORD-00223,2025-08-15,CUST-0115,North,Electronics,Keyboard,12,31.94,0.15,325.79,238.38,87.41,Retail
+ORD-00117,2025-08-16,CUST-0092,North,Home & Kitchen,Water Bottle,6,17.23,0,103.38,60.26,43.12,Retail
+ORD-00218,2025-08-17,CUST-0093,South,Office Supplies,Pens Set,5,6.21,0.15,26.39,12.75,13.64,Online
+ORD-00023,2025-08-18,CUST-0020,West,Furniture,Standing Desk,3,258.45,0.05,736.58,533.91,202.67,Wholesale
+ORD-00227,2025-08-18,CUST-0031,South,Home & Kitchen,Blender,2,58.36,0.15,99.21,71.52,27.69,Wholesale
+ORD-00359,2025-08-18,CUST-0112,South,Furniture,Desk Lamp,4,26.33,0,105.32,63.04,42.28,Wholesale
+ORD-00423,2025-08-18,CUST-0011,West,Furniture,Office Chair,3,150.45,0,451.35,231.73,219.62,Retail
+ORD-00434,2025-08-19,CUST-0002,North,Home & Kitchen,Blender,6,60.9,0,365.4,187.5,177.9,Wholesale
+ORD-00325,2025-08-20,CUST-0078,North,Office Supplies,Stapler,5,8.41,0,42.05,29.69,12.36,Online
+ORD-00093,2025-08-22,CUST-0018,East,Furniture,Standing Desk,4,260.34,0.15,885.16,642.81,242.35,Retail
+ORD-00031,2025-08-23,CUST-0090,North,Electronics,Wireless Mouse,9,18.02,0,162.18,83.86,78.32,Online
+ORD-00005,2025-08-24,CUST-0093,South,Electronics,Monitor,2,174.04,0.15,295.87,194.1,101.77,Wholesale
+ORD-00477,2025-08-24,CUST-0057,South,Electronics,Monitor,2,167.55,0.05,318.35,209.29,109.06,Retail
+ORD-00330,2025-08-25,CUST-0008,West,Electronics,Keyboard,10,33.65,0.1,302.85,178.86,123.99,Wholesale
+ORD-00369,2025-08-26,CUST-0115,South,Home & Kitchen,Coffee Maker,11,71.9,0,790.9,487.87,303.03,Retail
+ORD-00056,2025-08-27,CUST-0006,West,Home & Kitchen,Coffee Maker,4,73.67,0.1,265.21,184.46,80.75,Retail
+ORD-00215,2025-08-28,CUST-0066,South,Office Supplies,Printer Paper,2,11.35,0.05,21.56,13.12,8.44,Online
+ORD-00226,2025-08-30,CUST-0108,East,Electronics,Headphones,7,57.37,0,401.59,278.88,122.71,Retail
+ORD-00486,2025-08-30,CUST-0096,East,Office Supplies,Pens Set,3,5.93,0.1,16.01,9.56,6.45,Retail
+ORD-00021,2025-08-31,CUST-0106,West,Home & Kitchen,Water Bottle,2,16.41,0,32.82,19.01,13.81,Wholesale
+ORD-00050,2025-09-01,CUST-0127,West,Electronics,Monitor,7,171.2,0.15,1018.64,687.56,331.08,Online
+ORD-00274,2025-09-01,CUST-0030,North,Electronics,Monitor,12,174.78,0.1,1887.62,1064.76,822.86,Retail
+ORD-00461,2025-09-04,CUST-0012,West,Furniture,Office Chair,11,145.51,0.1,1440.55,840.86,599.69,Online
+ORD-00462,2025-09-04,CUST-0123,South,Home & Kitchen,Storage Box,10,13.1,0.15,111.35,57.62,53.73,Online
+ORD-00074,2025-09-05,CUST-0078,North,Office Supplies,Pens Set,2,5.8,0,11.6,6.74,4.86,Wholesale
+ORD-00106,2025-09-05,CUST-0076,North,Electronics,Keyboard,7,31.28,0.15,186.12,104.76,81.36,Wholesale
+ORD-00401,2025-09-05,CUST-0034,West,Home & Kitchen,Water Bottle,10,16.71,0.1,150.39,97.93,52.46,Retail
+ORD-00244,2025-09-08,CUST-0126,South,Home & Kitchen,Blender,3,58.72,0.05,167.35,114.08,53.27,Wholesale
+ORD-00339,2025-09-09,CUST-0123,North,Electronics,Wireless Mouse,1,18.29,0,18.29,8.88,9.41,Retail
+ORD-00405,2025-09-09,CUST-0097,West,Office Supplies,Printer Paper,6,11.14,0.05,63.5,34.44,29.06,Online
+ORD-00115,2025-09-10,CUST-0139,West,Electronics,Wireless Mouse,4,16.95,0.15,57.63,34.98,22.65,Wholesale
+ORD-00234,2025-09-11,CUST-0107,West,Electronics,Headphones,11,57.52,0.1,569.45,324.16,245.29,Online
+ORD-00285,2025-09-11,CUST-0011,West,Electronics,Wireless Mouse,5,18.93,0.15,80.45,46.88,33.57,Wholesale
+ORD-00471,2025-09-11,CUST-0131,South,Home & Kitchen,Coffee Maker,4,72.43,0.15,246.26,120.52,125.74,Wholesale
+ORD-00172,2025-09-12,CUST-0021,West,Home & Kitchen,Storage Box,9,14.67,0.05,125.43,85.74,39.69,Wholesale
+ORD-00241,2025-09-12,CUST-0053,East,Home & Kitchen,Coffee Maker,12,78.14,0.1,843.91,480.75,363.16,Retail
+ORD-00395,2025-09-12,CUST-0029,West,Furniture,Standing Desk,6,239.31,0,1435.86,959.24,476.62,Online
+ORD-00251,2025-09-13,CUST-0059,South,Home & Kitchen,Storage Box,10,14.88,0,148.8,109.72,39.08,Wholesale
+ORD-00204,2025-09-14,CUST-0123,West,Home & Kitchen,Coffee Maker,12,75.22,0,902.64,575.03,327.61,Retail
+ORD-00382,2025-09-14,CUST-0039,South,Electronics,Monitor,9,177.5,0.05,1517.62,1098.51,419.11,Online
+ORD-00197,2025-09-16,CUST-0101,East,Home & Kitchen,Storage Box,10,13.15,0.15,111.77,84.17,27.6,Retail
+ORD-00146,2025-09-17,CUST-0074,North,Electronics,Headphones,8,50.93,0.1,366.7,213.88,152.82,Wholesale
+ORD-00446,2025-09-17,CUST-0140,West,Electronics,Monitor,10,191.7,0,1917.0,1216.23,700.77,Wholesale
+ORD-00430,2025-09-18,CUST-0132,North,Home & Kitchen,Blender,1,65.95,0.05,62.65,33.45,29.2,Online
+ORD-00468,2025-09-18,CUST-0042,West,Home & Kitchen,Storage Box,9,14.44,0.15,110.47,74.89,35.58,Wholesale
+ORD-00421,2025-09-19,CUST-0081,North,Office Supplies,Notebook Pack,7,7.89,0.1,49.71,34.83,14.88,Online
+ORD-00049,2025-09-21,CUST-0007,North,Office Supplies,Notebook Pack,4,7.65,0.05,29.07,15.57,13.5,Online
+ORD-00170,2025-09-21,CUST-0092,North,Home & Kitchen,Blender,5,64.51,0,322.55,172.08,150.47,Wholesale
+ORD-00367,2025-09-21,CUST-0135,North,Furniture,Office Chair,5,142.76,0.15,606.73,423.83,182.9,Online
+ORD-00376,2025-09-22,CUST-0007,West,Furniture,Office Chair,10,148.72,0.1,1338.48,897.6,440.88,Retail
+ORD-00361,2025-09-24,CUST-0029,West,Home & Kitchen,Coffee Maker,12,76.05,0.15,775.71,542.12,233.59,Online
+ORD-00098,2025-09-27,CUST-0040,North,Home & Kitchen,Coffee Maker,12,73.92,0,887.04,588.41,298.63,Retail
+ORD-00210,2025-09-29,CUST-0026,South,Furniture,Desk Lamp,1,27.61,0,27.61,18.8,8.81,Online
+ORD-00413,2025-09-29,CUST-0046,South,Electronics,Monitor,10,192.22,0.1,1729.98,1208.74,521.24,Wholesale
+ORD-00075,2025-10-01,CUST-0033,West,Furniture,Bookshelf,1,95.81,0,95.81,64.7,31.11,Online
+ORD-00386,2025-10-01,CUST-0005,North,Furniture,Bookshelf,1,98.9,0.05,93.95,59.07,34.88,Wholesale
+ORD-00418,2025-10-01,CUST-0014,North,Office Supplies,Stapler,1,8.43,0.15,7.17,4.21,2.96,Online
+ORD-00465,2025-10-02,CUST-0053,West,Home & Kitchen,Storage Box,10,15.1,0.05,143.45,84.82,58.63,Wholesale
+ORD-00095,2025-10-03,CUST-0083,South,Home & Kitchen,Storage Box,6,14.59,0.15,74.41,43.58,30.83,Wholesale
+ORD-00500,2025-10-04,CUST-0145,West,Office Supplies,Stapler,3,8.53,0.15,21.75,14.08,7.67,Wholesale
+ORD-00089,2025-10-05,CUST-0128,West,Home & Kitchen,Blender,1,62.18,0,62.18,40.69,21.49,Online
+ORD-00355,2025-10-06,CUST-0068,West,Home & Kitchen,Water Bottle,6,15.67,0.1,84.62,51.18,33.44,Retail
+ORD-00189,2025-10-07,CUST-0077,West,Office Supplies,Pens Set,8,6.29,0,50.32,33.8,16.52,Online
+ORD-00211,2025-10-09,CUST-0074,East,Furniture,Standing Desk,11,259.06,0.1,2564.69,1374.28,1190.41,Retail
+ORD-00221,2025-10-09,CUST-0115,East,Home & Kitchen,Water Bottle,4,16.96,0.15,57.66,29.0,28.66,Online
+ORD-00033,2025-10-11,CUST-0142,South,Office Supplies,Notebook Pack,3,7.51,0.05,21.4,10.91,10.49,Retail
+ORD-00072,2025-10-11,CUST-0070,East,Office Supplies,Stapler,12,8.76,0.15,89.35,60.47,28.88,Retail
+ORD-00026,2025-10-12,CUST-0139,North,Home & Kitchen,Water Bottle,4,15.28,0.05,58.06,28.82,29.24,Wholesale
+ORD-00424,2025-10-12,CUST-0120,South,Office Supplies,Printer Paper,3,12.66,0.15,32.28,15.55,16.73,Online
+ORD-00488,2025-10-12,CUST-0122,North,Home & Kitchen,Blender,4,64.98,0,259.92,178.51,81.41,Online
+ORD-00052,2025-10-13,CUST-0144,East,Furniture,Office Chair,8,151.99,0,1215.92,810.92,405.0,Retail
+ORD-00198,2025-10-13,CUST-0012,North,Office Supplies,Printer Paper,4,12.02,0.15,40.87,25.34,15.53,Online
+ORD-00466,2025-10-13,CUST-0079,East,Home & Kitchen,Water Bottle,6,16.14,0.15,82.31,45.36,36.95,Wholesale
+ORD-00236,2025-10-15,CUST-0053,East,Home & Kitchen,Blender,9,58.37,0.15,446.53,244.7,201.83,Wholesale
+ORD-00343,2025-10-15,CUST-0076,South,Office Supplies,Printer Paper,11,12.6,0.15,117.81,69.03,48.78,Online
+ORD-00408,2025-10-15,CUST-0117,East,Furniture,Standing Desk,6,273.53,0.05,1559.12,1104.86,454.26,Wholesale
+ORD-00490,2025-10-15,CUST-0122,North,Electronics,Monitor,2,167.33,0,334.66,236.9,97.76,Retail
+ORD-00222,2025-10-16,CUST-0043,East,Electronics,Wireless Mouse,9,17.14,0.15,131.12,82.64,48.48,Wholesale
+ORD-00267,2025-10-16,CUST-0054,West,Furniture,Desk Lamp,11,25.88,0.15,241.98,165.42,76.56,Retail
+ORD-00284,2025-10-17,CUST-0044,West,Electronics,Keyboard,5,30.85,0,154.25,97.26,56.99,Wholesale
+ORD-00449,2025-10-17,CUST-0017,East,Furniture,Standing Desk,6,248.3,0,1489.8,918.52,571.28,Retail
+ORD-00252,2025-10-18,CUST-0140,North,Home & Kitchen,Storage Box,1,14.41,0,14.41,8.05,6.36,Online
+ORD-00440,2025-10-18,CUST-0065,North,Electronics,Monitor,11,167.71,0.15,1568.09,1047.6,520.49,Online
+ORD-00047,2025-10-19,CUST-0149,East,Office Supplies,Stapler,9,8.72,0,78.48,42.29,36.19,Retail
+ORD-00476,2025-10-22,CUST-0087,West,Office Supplies,Stapler,7,8.98,0.15,53.43,29.29,24.14,Wholesale
+ORD-00348,2025-10-23,CUST-0006,East,Furniture,Desk Lamp,8,29.34,0,234.72,114.86,119.86,Retail
+ORD-00441,2025-10-25,CUST-0073,North,Home & Kitchen,Storage Box,6,14.38,0,86.28,47.08,39.2,Online
+ORD-00485,2025-10-25,CUST-0068,South,Electronics,Headphones,6,58.18,0.15,296.72,157.97,138.75,Retail
+ORD-00037,2025-10-26,CUST-0011,East,Furniture,Standing Desk,3,252.02,0,756.06,553.22,202.84,Online
+ORD-00011,2025-10-27,CUST-0127,North,Home & Kitchen,Blender,6,66.93,0,401.58,208.31,193.27,Online
+ORD-00257,2025-10-27,CUST-0022,East,Home & Kitchen,Coffee Maker,10,78.58,0.05,746.51,507.38,239.13,Online
+ORD-00324,2025-10-27,CUST-0031,East,Electronics,Keyboard,2,31.74,0,63.48,36.05,27.43,Online
+ORD-00435,2025-10-27,CUST-0078,North,Electronics,Wireless Mouse,6,16.87,0.15,86.04,60.26,25.78,Retail
+ORD-00306,2025-10-28,CUST-0102,East,Electronics,Wireless Mouse,5,16.67,0,83.35,41.42,41.93,Wholesale
+ORD-00370,2025-10-28,CUST-0073,North,Office Supplies,Pens Set,3,6.24,0.05,17.78,11.96,5.82,Retail
+ORD-00452,2025-10-28,CUST-0089,West,Electronics,Headphones,7,55.14,0,385.98,223.41,162.57,Retail
+ORD-00019,2025-10-29,CUST-0018,North,Furniture,Desk Lamp,1,28.93,0,28.93,14.36,14.57,Retail
+ORD-00302,2025-10-29,CUST-0022,South,Home & Kitchen,Storage Box,7,14.65,0.05,97.42,53.52,43.9,Wholesale
+ORD-00298,2025-10-31,CUST-0109,South,Furniture,Standing Desk,1,268.14,0,268.14,190.06,78.08,Retail
+ORD-00029,2025-11-01,CUST-0067,South,Electronics,Wireless Mouse,7,18.19,0.15,108.23,61.54,46.69,Wholesale
+ORD-00120,2025-11-02,CUST-0029,North,Electronics,Headphones,3,55.35,0,166.05,116.83,49.22,Online
+ORD-00281,2025-11-02,CUST-0045,South,Furniture,Standing Desk,7,259.45,0,1816.15,1145.02,671.13,Retail
+ORD-00335,2025-11-02,CUST-0092,South,Furniture,Office Chair,5,152.16,0,760.8,465.66,295.14,Online
+ORD-00459,2025-11-02,CUST-0134,West,Electronics,Keyboard,7,30.12,0.1,189.76,91.96,97.8,Online
+ORD-00137,2025-11-03,CUST-0066,East,Electronics,Wireless Mouse,4,19.28,0.05,73.26,50.91,22.35,Retail
+ORD-00303,2025-11-04,CUST-0049,West,Office Supplies,Notebook Pack,11,7.62,0.05,79.63,51.75,27.88,Retail
+ORD-00416,2025-11-05,CUST-0075,East,Office Supplies,Pens Set,12,6.13,0.15,62.53,33.53,29.0,Wholesale
+ORD-00238,2025-11-06,CUST-0123,South,Electronics,Wireless Mouse,4,18.65,0.15,63.41,40.36,23.05,Retail
+ORD-00453,2025-11-06,CUST-0072,South,Electronics,Keyboard,8,30.62,0,244.96,152.87,92.09,Online
+ORD-00393,2025-11-07,CUST-0030,North,Furniture,Standing Desk,2,269.1,0.15,457.47,234.67,222.8,Retail
+ORD-00460,2025-11-07,CUST-0137,North,Electronics,Keyboard,8,32.51,0.15,221.07,160.45,60.62,Online
+ORD-00470,2025-11-08,CUST-0015,South,Electronics,Monitor,7,184.5,0.15,1097.77,614.98,482.79,Wholesale
+ORD-00053,2025-11-10,CUST-0071,West,Home & Kitchen,Blender,3,61.5,0.1,166.05,114.66,51.39,Wholesale
+ORD-00404,2025-11-10,CUST-0127,South,Electronics,Wireless Mouse,11,18.02,0,198.22,121.19,77.03,Online
+ORD-00340,2025-11-11,CUST-0083,North,Furniture,Desk Lamp,6,29.88,0,179.28,128.44,50.84,Online
+ORD-00350,2025-11-11,CUST-0014,North,Home & Kitchen,Coffee Maker,7,76.29,0,534.03,321.26,212.77,Retail
+ORD-00200,2025-11-12,CUST-0077,West,Office Supplies,Pens Set,9,6.03,0.15,46.13,31.3,14.83,Online
+ORD-00288,2025-11-12,CUST-0138,South,Furniture,Desk Lamp,4,28.31,0,113.24,71.23,42.01,Retail
+ORD-00332,2025-11-14,CUST-0023,East,Furniture,Bookshelf,8,100.82,0.1,725.9,445.8,280.1,Retail
+ORD-00409,2025-11-14,CUST-0057,North,Home & Kitchen,Storage Box,12,13.14,0.1,141.91,98.29,43.62,Retail
+ORD-00482,2025-11-14,CUST-0131,East,Office Supplies,Stapler,10,8.99,0.05,85.41,64.54,20.87,Retail
+ORD-00164,2025-11-15,CUST-0132,South,Home & Kitchen,Coffee Maker,2,76.16,0.1,137.09,66.43,70.66,Wholesale
+ORD-00318,2025-11-15,CUST-0051,South,Furniture,Standing Desk,6,279.63,0.15,1426.11,1082.96,343.15,Online
+ORD-00100,2025-11-17,CUST-0074,South,Home & Kitchen,Coffee Maker,10,71.82,0,718.2,482.37,235.83,Wholesale
+ORD-00144,2025-11-18,CUST-0145,East,Home & Kitchen,Blender,10,61.49,0.15,522.66,386.12,136.54,Wholesale
+ORD-00384,2025-11-20,CUST-0044,South,Furniture,Bookshelf,11,87.47,0,962.17,535.53,426.64,Retail
+ORD-00125,2025-11-21,CUST-0111,North,Office Supplies,Stapler,10,8.7,0.15,73.95,45.96,27.99,Wholesale
+ORD-00256,2025-11-21,CUST-0111,South,Office Supplies,Stapler,8,8.79,0,70.32,52.28,18.04,Wholesale
+ORD-00007,2025-11-22,CUST-0019,South,Office Supplies,Printer Paper,6,11.44,0.05,65.21,36.18,29.03,Wholesale
+ORD-00001,2025-11-24,CUST-0027,North,Electronics,Wireless Mouse,12,17.27,0.05,196.88,102.19,94.69,Wholesale
+ORD-00042,2025-11-25,CUST-0149,East,Home & Kitchen,Storage Box,1,14.84,0,14.84,8.21,6.63,Online
+ORD-00187,2025-11-25,CUST-0145,North,Furniture,Desk Lamp,3,28.99,0.15,73.92,48.01,25.91,Online
+ORD-00245,2025-11-25,CUST-0060,North,Electronics,Wireless Mouse,2,18.76,0,37.52,22.34,15.18,Wholesale
+ORD-00109,2025-11-27,CUST-0024,East,Electronics,Headphones,8,55.7,0,445.6,305.26,140.34,Retail
+ORD-00143,2025-11-27,CUST-0040,North,Furniture,Desk Lamp,2,26.91,0,53.82,28.45,25.37,Online
+ORD-00212,2025-11-27,CUST-0010,South,Electronics,Wireless Mouse,11,17.23,0.15,161.1,110.65,50.45,Retail
+ORD-00304,2025-11-27,CUST-0019,North,Electronics,Keyboard,8,30.02,0.1,216.14,133.98,82.16,Retail
+ORD-00439,2025-11-27,CUST-0030,South,Furniture,Desk Lamp,3,28.52,0,85.56,47.12,38.44,Wholesale
+ORD-00445,2025-11-27,CUST-0020,North,Electronics,Headphones,3,52.33,0.15,133.44,91.46,41.98,Online
+ORD-00066,2025-11-28,CUST-0118,South,Office Supplies,Notebook Pack,7,7.5,0.1,47.25,35.39,11.86,Retail
+ORD-00092,2025-11-28,CUST-0124,West,Furniture,Standing Desk,12,260.37,0.05,2968.22,1651.99,1316.23,Online
+ORD-00275,2025-11-28,CUST-0085,West,Electronics,Keyboard,12,32.08,0,384.96,244.27,140.69,Retail
+ORD-00003,2025-11-29,CUST-0041,West,Home & Kitchen,Water Bottle,8,15.43,0.15,104.92,75.9,29.02,Retail
+ORD-00400,2025-11-29,CUST-0027,West,Furniture,Office Chair,3,156.17,0,468.51,335.65,132.86,Wholesale
+ORD-00428,2025-11-29,CUST-0063,North,Electronics,Wireless Mouse,11,17.84,0.05,186.43,136.7,49.73,Wholesale
+ORD-00086,2025-11-30,CUST-0024,West,Home & Kitchen,Storage Box,3,13.86,0.15,35.34,25.02,10.32,Retail
+ORD-00097,2025-11-30,CUST-0026,West,Furniture,Standing Desk,1,260.1,0,260.1,167.83,92.27,Online
+ORD-00148,2025-11-30,CUST-0116,North,Furniture,Bookshelf,10,95.02,0.1,855.18,639.81,215.37,Retail
+ORD-00195,2025-12-01,CUST-0068,East,Home & Kitchen,Storage Box,9,14.78,0,133.02,79.9,53.12,Retail
+ORD-00407,2025-12-01,CUST-0024,East,Electronics,Wireless Mouse,7,16.66,0.1,104.96,66.52,38.44,Wholesale
+ORD-00010,2025-12-02,CUST-0144,East,Home & Kitchen,Blender,11,58.46,0.1,578.75,300.43,278.32,Wholesale
+ORD-00202,2025-12-02,CUST-0098,South,Furniture,Office Chair,10,137.36,0.1,1236.24,811.13,425.11,Wholesale
+ORD-00310,2025-12-03,CUST-0089,East,Furniture,Office Chair,1,149.67,0,149.67,78.71,70.96,Online
+ORD-00320,2025-12-03,CUST-0126,North,Home & Kitchen,Storage Box,2,14.07,0,28.14,15.38,12.76,Online
+ORD-00017,2025-12-04,CUST-0055,South,Home & Kitchen,Water Bottle,5,16.95,0.15,72.04,43.11,28.93,Wholesale
+ORD-00135,2025-12-05,CUST-0132,North,Home & Kitchen,Blender,10,61.15,0.1,550.35,297.39,252.96,Retail
+ORD-00233,2025-12-05,CUST-0045,West,Furniture,Standing Desk,5,241.74,0.05,1148.27,856.13,292.14,Wholesale
+ORD-00293,2025-12-07,CUST-0055,West,Office Supplies,Notebook Pack,9,7.64,0.1,61.88,37.15,24.73,Retail
+ORD-00219,2025-12-08,CUST-0080,North,Electronics,Monitor,5,177.28,0,886.4,550.19,336.21,Wholesale
+ORD-00473,2025-12-09,CUST-0018,North,Home & Kitchen,Blender,10,62.18,0,621.8,426.77,195.03,Wholesale
+ORD-00113,2025-12-11,CUST-0007,East,Office Supplies,Stapler,11,8.44,0.05,88.2,48.11,40.09,Wholesale
+ORD-00316,2025-12-11,CUST-0018,West,Electronics,Keyboard,4,34.46,0.15,117.16,87.54,29.62,Retail
+ORD-00493,2025-12-11,CUST-0038,South,Home & Kitchen,Blender,2,63.13,0.1,113.63,69.3,44.33,Wholesale
+ORD-00455,2025-12-12,CUST-0006,South,Home & Kitchen,Blender,4,58.64,0.15,199.38,142.23,57.15,Online
+ORD-00112,2025-12-13,CUST-0117,East,Home & Kitchen,Storage Box,2,12.91,0.1,23.24,14.65,8.59,Wholesale
+ORD-00176,2025-12-14,CUST-0093,West,Home & Kitchen,Coffee Maker,3,71.83,0,215.49,142.36,73.13,Wholesale
+ORD-00038,2025-12-16,CUST-0040,South,Furniture,Office Chair,6,153.91,0.15,784.94,466.09,318.85,Online
+ORD-00484,2025-12-18,CUST-0004,South,Furniture,Standing Desk,2,258.34,0.15,439.18,295.56,143.62,Retail
+ORD-00081,2025-12-19,CUST-0117,North,Home & Kitchen,Storage Box,1,13.53,0,13.53,7.57,5.96,Wholesale
+ORD-00190,2025-12-19,CUST-0037,East,Electronics,Keyboard,8,31.92,0.1,229.82,123.44,106.38,Wholesale
+ORD-00174,2025-12-20,CUST-0112,East,Home & Kitchen,Storage Box,8,14.51,0,116.08,85.35,30.73,Wholesale
+ORD-00268,2025-12-21,CUST-0065,South,Electronics,Monitor,11,169.61,0.1,1679.14,948.37,730.77,Wholesale
+ORD-00415,2025-12-21,CUST-0035,South,Furniture,Bookshelf,7,102.15,0.05,679.3,412.2,267.1,Retail
+ORD-00065,2025-12-23,CUST-0095,North,Office Supplies,Notebook Pack,10,7.8,0,78.0,46.8,31.2,Wholesale
+ORD-00248,2025-12-24,CUST-0135,East,Home & Kitchen,Water Bottle,2,16.06,0,32.12,17.58,14.54,Retail
+ORD-00338,2025-12-25,CUST-0127,East,Office Supplies,Printer Paper,10,12.65,0,126.5,89.42,37.08,Online
+ORD-00040,2025-12-26,CUST-0118,East,Electronics,Monitor,1,172.01,0.1,154.81,109.71,45.1,Retail
+ORD-00153,2025-12-26,CUST-0055,East,Electronics,Monitor,9,166.13,0.05,1420.41,804.64,615.77,Retail
+ORD-00392,2025-12-26,CUST-0134,East,Furniture,Desk Lamp,12,27.11,0,325.32,216.42,108.9,Wholesale
+ORD-00432,2025-12-26,CUST-0010,North,Home & Kitchen,Coffee Maker,12,69.29,0,831.48,566.01,265.47,Online
+ORD-00289,2025-12-27,CUST-0025,South,Office Supplies,Pens Set,10,6.43,0.05,61.08,38.12,22.96,Retail
+ORD-00426,2025-12-29,CUST-0107,West,Office Supplies,Printer Paper,3,11.17,0.15,28.48,17.7,10.78,Online
+ORD-00373,2025-12-30,CUST-0078,West,Office Supplies,Stapler,7,8.94,0.05,59.45,32.17,27.28,Wholesale
+ORD-00307,2025-12-31,CUST-0040,East,Home & Kitchen,Blender,12,57.86,0.1,624.89,393.83,231.06,Online
+ORD-00321,2025-12-31,CUST-0096,West,Office Supplies,Notebook Pack,1,8.51,0,8.51,5.32,3.19,Wholesale
