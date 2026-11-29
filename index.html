@@ -1,120 +1,214 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Marri Karthik — aspiring Data Analyst building skills in Excel, Python, SQL and Power BI." />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Marri Karthik - Aspiring Data Analyst, CSE Data Science student.">
   <title>Marri Karthik | Data Analyst Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
-  <script src="script.js" defer></script>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1120;
+      color: #e5e7eb;
+      line-height: 1.7;
+    }
+    a { color: #38bdf8; text-decoration: none; }
+    a:hover { color: #7dd3fc; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: #111827; border-bottom: 1px solid #263449;
+      padding: 16px 7%;
+      display: flex; justify-content: space-between;
+      align-items: center; flex-wrap: wrap; gap: 12px;
+    }
+    header h2 { color: #38bdf8; }
+    nav { display: flex; gap: 18px; flex-wrap: wrap; }
+    nav a { color: #e5e7eb; font-size: 14px; }
+    section { padding: 65px 8%; }
+    .hero { min-height: 75vh; display: flex; flex-direction: column;
+      justify-content: center; align-items: flex-start; }
+    .tag { color: #38bdf8; font-weight: bold; }
+    h1 { font-size: clamp(38px, 7vw, 65px); line-height: 1.2; margin: 15px 0; }
+    h1 span, h2 { color: #38bdf8; }
+    h2 { font-size: 30px; margin-bottom: 22px; }
+    .hero p { max-width: 650px; color: #cbd5e1; font-size: 18px; }
+    .btn {
+      display: inline-block; margin: 22px 12px 0 0;
+      padding: 11px 22px; border-radius: 7px;
+      background: #0284c7; color: white; font-weight: bold;
+    }
+    .btn.secondary { background: transparent; border: 1px solid #38bdf8; }
+    .dark { background: #111827; }
+    .card {
+      background: #172338; padding: 23px; border-radius: 12px;
+      border: 1px solid #293b54; margin-bottom: 17px;
+    }
+    .card h3 { color: #f1f5f9; margin-bottom: 8px; }
+    .card p { color: #cbd5e1; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+    .skills { display: flex; flex-wrap: wrap; gap: 12px; }
+    .skills span {
+      background: #172338; border: 1px solid #334155;
+      padding: 9px 16px; border-radius: 20px;
+    }
+    footer { text-align: center; padding: 28px; background: #111827; color: #94a3b8; }
+    @media(max-width: 600px) {
+      header { padding: 15px 5%; }
+      nav { gap: 11px; }
+      section { padding: 48px 6%; }
+    }
+  </style>
 </head>
+
 <body>
-  <div class="page-glow glow-one"></div><div class="page-glow glow-two"></div>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Marri Karthik home"><span class="brand-mark">MK</span><span>Marri Karthik<span class="brand-dot">.</span></span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav-links" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#learning">Learning</a><a href="#projects">Projects</a><a href="#certifications">Certificates</a>
-      <a class="nav-cta" href="#contact">Let's connect <span>↗</span></a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero section-wrap" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> OPEN TO INTERNSHIP OPPORTUNITIES <span class="eyebrow-line"></span></div>
-        <p class="hero-kicker">HELLO, I'M</p>
-        <h1>Marri<br><span>Karthik</span><i>.</i></h1>
-        <h2>Aspiring Data Analyst <span class="accent-text">learning by doing.</span></h2>
-        <p class="hero-description">B.Tech Data Science student building practical skills in spreadsheet analysis, Python and data visualisation. I am learning step by step and developing projects to turn data into useful insights.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
-          <a class="button button-ghost" href="#contact">Get in touch</a>
-          <a class="button button-primary" href="./karthik.pdf" download="Marri-Karthik-Resume.pdf">Download Resume ↓</a>
-        </div>
-        <div class="hero-meta"><span><b>01</b> Curious mindset</span><span><b>02</b> Analytical thinking</span><span><b>03</b> Continuous learner</span></div>
-      </div>
-      <div class="hero-visual" aria-label="Decorative data visualization">
-        <div class="visual-top"><span>DATA / INSIGHTS</span><span class="live-label">● LEARNING IN PROGRESS</span></div>
-        <div class="chart-card">
-          <div class="chart-heading"><div><span class="muted-label">THE BIG PICTURE</span><h3>Learn. Practise. Analyse.</h3></div><span class="chart-icon">↗</span></div>
-          <div class="bars" aria-hidden="true"><i style="--h:32%"></i><i style="--h:48%"></i><i style="--h:39%"></i><i style="--h:65%"></i><i style="--h:56%"></i><i style="--h:78%"></i><i style="--h:68%"></i><i style="--h:94%"></i><i style="--h:82%"></i><i style="--h:100%"></i></div>
-          <div class="chart-axis"><span>LEARN</span><span>PRACTISE</span><span>COMMUNICATE</span></div>
-        </div>
-        <div class="floating-chip chip-python"><span>Py</span> Python</div>
-        <div class="floating-chip chip-sql"><span>▤</span> SQL</div>
-        <div class="visual-caption"><span class="caption-line"></span><span>ASK BETTER QUESTIONS. FIND BETTER ANSWERS.</span></div>
-      </div>
-      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
-    </section>
+<header>
+  <h2>Karthik.</h2>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-    <section class="section-wrap about-section" id="about">
-      <div class="section-label"><span>01 / ABOUT</span><span class="label-rule"></span></div>
-      <div class="section-heading-grid">
-        <h2>Numbers tell stories.<br><span class="muted-heading">I'm learning to uncover them.</span></h2>
-        <div class="about-copy">
-          <p>I'm Marri Karthik, a B.Tech Data Science student working towards an entry-level Data Analyst role.</p>
-          <p>I am developing my skills through structured lessons and hands-on practice. My current focus is learning Excel fundamentals, strengthening my basic Python knowledge, and then progressing to SQL and Power BI.</p>
-          <p class="small-note">This portfolio is updated as I complete real exercises and projects. Skills, projects and certificates are labelled honestly by their current status.</p>
-        </div>
-      </div>
-      <div class="about-strip"><div><span class="strip-number">01</span><span>Learn with curiosity</span></div><div><span class="strip-number">02</span><span>Validate the details</span></div><div><span class="strip-number">03</span><span>Share useful insights</span></div></div>
-    </section>
+<section class="hero">
+  <span class="tag">ASPIRING DATA ANALYST</span>
+  <h1>Hi, I'm <span>Marri Karthik</span></h1>
+  <p>
+    A Computer Science and Data Science student passionate about
+    technology, problem-solving, and turning data into meaningful insights.
+    Currently building my skills in Excel, Python, SQL, and data analytics.
+  </p>
+  <div>
+    <a class="btn" href="#projects">Explore My Work</a>
+    <a class="btn secondary" href="karthik.pdf" target="_blank">View Resume</a>
+  </div>
+</section>
 
-    <section class="section-wrap skills-section" id="skills">
-      <div class="section-label"><span>02 / TOOLKIT</span><span class="label-rule"></span></div>
-      <div class="section-title-row"><h2>Skills & <span class="muted-heading">tools.</span></h2><p>My current learning level—not a claim of professional mastery.</p></div>
-      <div class="skills-grid">
-        <article class="skill-card"><div class="skill-card-top"><span class="skill-index">01</span><span class="skill-symbol">▦</span></div><h3>Microsoft Excel</h3><p>Beginner — currently learning spreadsheet fundamentals and practical data handling.</p><div class="tag-list"><span>Data Entry</span><span>Cell References</span><span>Basic Formulas</span></div></article>
-        <article class="skill-card"><div class="skill-card-top"><span class="skill-index">02</span><span class="skill-symbol">Py</span></div><h3>Python</h3><p>Basic knowledge — building a foundation for data analysis.</p><div class="tag-list"><span>Python Basics</span><span>Learning Pandas</span></div></article>
-        <article class="skill-card"><div class="skill-card-top"><span class="skill-index">03</span><span class="skill-symbol">SQL</span></div><h3>SQL</h3><p>Upcoming — not started yet.</p><div class="tag-list"><span>Planned Learning</span></div></article>
-        <article class="skill-card"><div class="skill-card-top"><span class="skill-index">04</span><span class="skill-symbol">◫</span></div><h3>Power BI</h3><p>Upcoming — not started yet.</p><div class="tag-list"><span>Planned Learning</span></div></article>
-      </div>
-      <p class="disclaimer-line">I will update these levels only after completing practical exercises and being able to explain the skills.</p>
-    </section>
+<section id="about" class="dark">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      I am Marri Karthik, pursuing B.Tech in Computer Science and
+      Engineering (Data Science) at VFSTR, with an expected graduation
+      year of 2027.
+    </p>
+    <br>
+    <p>
+      I am interested in data analytics, technology, and solving
+      real-world problems. I am continuously developing my technical
+      abilities through practical learning and projects.
+    </p>
+    <br>
+    <p>
+      My current learning journey focuses on Excel, Python, SQL,
+      data visualization, and analytical thinking.
+    </p>
+  </div>
+</section>
 
-    <section class="section-wrap certifications-section" id="learning">
-      <div class="section-label"><span>03 / LEARNING JOURNEY</span><span class="label-rule"></span></div>
-      <div class="section-title-row"><h2>Learning <span class="muted-heading">roadmap.</span></h2><p>A structured path towards entry-level Data Analyst opportunities.</p></div>
-      <div class="cert-row"><span class="cert-number">01</span><div><h3>Excel</h3><p>Current focus · Beginner foundations and practice</p></div><span class="cert-status">IN PROGRESS</span></div>
-      <div class="cert-row"><span class="cert-number">02</span><div><h3>SQL</h3><p>Next: queries, filtering, grouping and joins</p></div><span class="cert-status">UPCOMING</span></div>
-      <div class="cert-row"><span class="cert-number">03</span><div><h3>Power BI</h3><p>Next: Power Query, data modelling and dashboards</p></div><span class="cert-status">UPCOMING</span></div>
-      <div class="cert-row"><span class="cert-number">04</span><div><h3>Python for Data Analysis</h3><p>Build on Python basics with Pandas, cleaning and visualisation</p></div><span class="cert-status">FOUNDATION</span></div>
-    </section>
+<section id="skills">
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <span>Python - Basic</span>
+    <span>Excel - Beginner</span>
+    <span>SQL - Upcoming</span>
+    <span>Power BI - Upcoming</span>
+    <span>Data Analysis - Learning</span>
+    <span>Problem Solving</span>
+    <span>HTML</span>
+    <span>CSS</span>
+  </div>
+</section>
 
-    <section class="section-wrap projects-section" id="projects">
-      <div class="section-label"><span>04 / PROJECT WORK</span><span class="label-rule"></span></div>
-      <div class="section-title-row"><h2>Projects in <span class="muted-heading">progress.</span></h2><p>These are planned practice projects. They will be linked here after completion and review.</p></div>
-      <div class="projects-grid">
-        <article class="project-card project-featured"><div class="project-art art-sales"><div class="art-top"><span>PROJECT / 001</span><span>EXCEL</span></div><div class="mini-dashboard"><div class="mini-dash-title">Student performance <b>↗</b></div><div class="mini-metric"><span>PLANNED ANALYSIS</span><strong>Clean → Summarise → Explain</strong></div><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div><div class="project-info"><div class="project-meta"><span>BEGINNER PROJECT</span><span>01</span></div><h3>Student Performance Analysis</h3><p>Planned Excel project to practise organising marks data, calculating summaries and identifying subject-wise patterns.</p><div class="project-tags"><span>Excel</span><span>Formulas</span><span>Charts</span></div><div class="project-links"><span class="placeholder-note">PLANNED — NOT YET COMPLETED</span></div></div></article>
-        <article class="project-card"><div class="project-art art-sql"><div class="art-top"><span>PROJECT / 002</span><span>SQL</span></div><div class="code-window"><div class="code-dots">● ● ●</div><p><em>SELECT</em> category,</p><p>&nbsp; <em>SUM</em>(sales)</p><p><em>FROM</em> orders</p><p><em>GROUP BY</em> category;</p></div></div><div class="project-info"><div class="project-meta"><span>DATABASE ANALYSIS</span><span>02</span></div><h3>Retail Sales SQL Analysis</h3><p>Planned project to practise filtering, aggregations, joins and answering business questions.</p><div class="project-tags"><span>SQL</span><span>GROUP BY</span><span>JOINS</span></div><div class="project-links"><span class="placeholder-note">PLANNED — NOT YET COMPLETED</span></div></div></article>
-        <article class="project-card"><div class="project-art art-dashboard"><div class="art-top"><span>PROJECT / 003</span><span>POWER BI</span></div><div class="dashboard-shapes"><div class="dash-tile"></div><div class="dash-tile"></div><div class="dash-graph"><span></span><span></span><span></span><span></span><span></span><span></span></div></div></div><div class="project-info"><div class="project-meta"><span>DATA VISUALISATION</span><span>03</span></div><h3>Business Performance Dashboard</h3><p>Planned dashboard to track sales, profit and order trends with interactive filters.</p><div class="project-tags"><span>Power BI</span><span>KPIs</span><span>Dashboard</span></div><div class="project-links"><span class="placeholder-note">PLANNED — NOT YET COMPLETED</span></div></div></article>
-      </div>
-    </section>
+<section id="projects" class="dark">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>AI Plagiarism Checker</h3>
+      <p>
+        An academic project focused on identifying similarities
+        in content using AI-based techniques.
+      </p>
+      <p><strong>Category:</strong> Artificial Intelligence</p>
+    </div>
+    <div class="card">
+      <h3>Data Analytics Projects</h3>
+      <p>
+        Currently developing practical projects using Excel,
+        Python, and SQL as part of my Data Analyst learning journey.
+      </p>
+      <p><strong>Status:</strong> Learning and developing</p>
+    </div>
+  </div>
+</section>
 
-    <section class="section-wrap certifications-section" id="certifications">
-      <div class="section-label"><span>05 / CERTIFICATIONS</span><span class="label-rule"></span></div>
-      <div class="section-title-row"><h2>Certificates <span class="muted-heading">earned.</span></h2><p>Only verified certificates will be displayed here.</p></div>
-      <div class="cert-row"><span class="cert-number">—</span><div><h3>No certificates added yet</h3><p>I will add the course provider, completion date and credential link after earning a certificate.</p></div><span class="cert-status">TO BE UPDATED</span></div>
-    </section>
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="card">
+    <h3>AI Data Analytics Internship</h3>
+    <p><strong>Organization:</strong> InAmigos Foundation</p>
+    <p>
+      Internship experience in the AI and Data Analytics domain.
+    </p>
+  </div>
+</section>
 
-    <section class="section-wrap contact-section" id="contact">
-      <div class="section-label"><span>06 / CONTACT</span><span class="label-rule"></span></div>
-      <div class="contact-panel">
-        <div><p class="hero-kicker">HAVE AN INTERNSHIP OR PROJECT IN MIND?</p><h2>Let's make<br><span class="accent-text">data matter.</span></h2><p class="contact-copy">I'm interested in learning opportunities, Data Analyst internships and entry-level roles.</p></div>
-        <div class="contact-details">
-          <a class="contact-link" href="mailto:marrikarthik@gmail.com"><span>EMAIL</span><strong>marrikarthik@gmail.com ↗</strong></a>
-          <a class="contact-link" href="https://github.com/MarriKarthik" target="_blank" rel="noreferrer"><span>GITHUB</span><strong>github.com/MarriKarthik ↗</strong></a>
-          <div class="contact-link"><span>LINKEDIN</span><strong>Add your exact LinkedIn profile URL before publishing ↗</strong></div>
-          <button class="copy-email" data-copy="marrikarthik@gmail.com">Copy email address <span>⧉</span></button>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">MK</span><span>Marri Karthik<span class="brand-dot">.</span></span></a><span>Designed to learn. Built to grow.</span><a href="#home">BACK TO TOP ↑</a><span class="copyright">© <span id="year"></span> MARRI KARTHIK</span></footer>
-  <div class="toast" role="status" aria-live="polite"></div>
+<section id="education" class="dark">
+  <h2>Education & Achievements</h2>
+  <div class="card">
+    <h3>B.Tech - Computer Science and Engineering (Data Science)</h3>
+    <p>VFSTR | 2023 - 2027</p>
+  </div>
+  <div class="card">
+    <h3>University Hackathon - Third Place</h3>
+    <p>Recognized with third place in a university-level hackathon.</p>
+  </div>
+</section>
+
+<section id="learning">
+  <h2>My Learning Roadmap</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>01. Excel</h3>
+      <p>Learning formulas, functions, data cleaning, PivotTables and dashboards.</p>
+    </div>
+    <div class="card">
+      <h3>02. SQL</h3>
+      <p>Preparing to learn queries, joins, grouping and database analysis.</p>
+    </div>
+    <div class="card">
+      <h3>03. Python</h3>
+      <p>Improving Python fundamentals and learning data analysis libraries.</p>
+    </div>
+    <div class="card">
+      <h3>04. Power BI</h3>
+      <p>Planning to learn visualization, reports and interactive dashboards.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="dark">
+  <h2>Let's Connect</h2>
+  <p>I'm interested in learning opportunities, internships,
+     and entry-level Data Analyst opportunities.</p>
+  <a class="btn" href="https://github.com/MarriKarthik"
+     target="_blank">GitHub Profile</a>
+  <a class="btn secondary"
+     href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+</section>
+
+<footer>
+  <p>© 2026 Marri Karthik. All Rights Reserved.</p>
+  <p>Aspiring Data Analyst | Always Learning</p>
+</footer>
+
 </body>
 </html>
